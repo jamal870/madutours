@@ -69,7 +69,15 @@
       var body = new URLSearchParams(new FormData(form)).toString();
       fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body })
         .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); ok.textContent = form.getAttribute('data-ok'); ok.hidden = false; form.reset(); })
-        .catch(function () { if (!useWa) { err.textContent = form.getAttribute('data-fail'); err.hidden = false; } })
+        .catch(function () {
+          if (useWa) return;
+          err.textContent = form.getAttribute('data-fail') + ' ';
+          var a = document.createElement('a');
+          a.href = 'https://wa.me/' + form.getAttribute('data-wa') + '?text=' + encodeURIComponent(waText());
+          a.target = '_blank'; a.rel = 'noopener';
+          a.textContent = form.querySelector('button[data-via=wa] span').textContent;
+          err.appendChild(a); err.hidden = false;
+        })
         .then(function () { buttons.forEach(function (b, i) { b.disabled = false; b.innerHTML = original[i]; }); });
     });
   }
