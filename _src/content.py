@@ -5,10 +5,11 @@ Kontaktdaten zentral hier aendern."""
 SITE = {
     "name": "Madutours",
     "domain": "https://madutours.com",
-    "email": "info@madutours.com",
-    "phone_display": "+212 661 352 895",
-    "phone_e164": "+212661352895",
-    "whatsapp": "212661352895",
+    "email": "madutours@gmail.com",
+    "phone_display": "+212 668 101 328",      # Marokko, zum Anrufen
+    "phone_e164": "+212668101328",
+    "whatsapp": "34613889602",                # Spanien, WhatsApp
+    "whatsapp_display": "+34 613 889 602",
     "address": "Hassi Labied, Merzouga 52202, Marruecos",
     "address_en": "Hassi Labied, Merzouga 52202, Morocco",
     "maps_query": "Hassi Labied, Merzouga, Morocco",
@@ -48,7 +49,7 @@ UI = {
                  "message": "Mensaje", "send_form": "Enviar solicitud", "send_wa": "Enviar por WhatsApp", "sending": "Enviando…",
                  "hint": "Te respondemos en menos de 24 horas. Si tienes prisa, el botón de WhatsApp envía el mismo mensaje a nuestro móvil.",
                  "ok": "¡Gracias! Hemos recibido tu solicitud y te respondemos en menos de 24 horas.",
-                 "fail": "No se ha podido enviar el formulario. Escríbenos por WhatsApp o a info@madutours.com.",
+                 "fail": "No se ha podido enviar el formulario. Escríbenos por WhatsApp o a madutours@gmail.com.",
                  "types": ["Ruta de varios días", "Excursión de un día", "Riad Madu", "Jaimas Madu (campamento)", "Quad o buggy", "Ruta personalizada"],
                  "subject": "Solicitud de reserva", "required": "Por favor, rellena nombre y mensaje."},
         "footer_tag": "Ven y disfruta de los mejores viajes a Marruecos.",
@@ -70,7 +71,7 @@ UI = {
                  "message": "Message", "send_form": "Send request", "send_wa": "Send via WhatsApp", "sending": "Sending…",
                  "hint": "We reply within 24 hours. If you are in a hurry, the WhatsApp button sends the same message to our phone.",
                  "ok": "Thank you! We have received your request and will reply within 24 hours.",
-                 "fail": "The form could not be sent. Please write to us on WhatsApp or at info@madutours.com.",
+                 "fail": "The form could not be sent. Please write to us on WhatsApp or at madutours@gmail.com.",
                  "types": ["Multi-day route", "One-day excursion", "Riad Madu", "Madu Luxury Camp", "Quad or buggy", "Custom route"],
                  "subject": "Booking request", "required": "Please fill in your name and a message."},
         "footer_tag": "Come and enjoy the best trips to Morocco.",
@@ -475,8 +476,8 @@ PAGES["reservas"] = {
 
 PAGES["contacto"] = {
     "kind": "contact", "hero_img": "2016/04/nuit.jpg",
-    "es": {"title": "Dónde estamos · Madutours", "desc": "Madutours, Hassi Labied, Merzouga 52202, Marruecos. Teléfono y WhatsApp +212 661 352 895, info@madutours.com.",
+    "es": {"title": "Dónde estamos · Madutours", "desc": "Madutours, Hassi Labied, Merzouga 52202, Marruecos. Teléfono +212 668 101 328, WhatsApp +34 613 889 602, madutours@gmail.com.",
            "h1": "Dónde estamos", "lead": "Estamos en Hassi Labied, el pueblo a pie de las dunas de Erg Chebbi, a 5 km de Merzouga y a 50 km de Erfoud."},
-    "en": {"title": "Where we are · Madutours", "desc": "Madutours, Hassi Labied, Merzouga 52202, Morocco. Phone and WhatsApp +212 661 352 895, info@madutours.com.",
+    "en": {"title": "Where we are · Madutours", "desc": "Madutours, Hassi Labied, Merzouga 52202, Morocco. Phone +212 668 101 328, WhatsApp +34 613 889 602, madutours@gmail.com.",
            "h1": "Where we are", "lead": "We are in Hassi Labied, the village at the foot of the Erg Chebbi dunes, 5 km from Merzouga and 50 km from Erfoud."},
 }

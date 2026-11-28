@@ -27,10 +27,9 @@ Nach ein paar Wochen kann er gelöscht werden (vorher ggf. `wp-content/uploads` 
 
 ## Danach bitte prüfen / anpassen
 
-- Telefon / WhatsApp: aktuell `+212 661 352 895` (aus der alten Seite). Stimmt die Nummer noch?
-- E-Mail: aktuell `info@madutours.com`. Existiert das Postfach noch? Falls nicht, im wepanel ein
-  Postfach anlegen oder eine andere Adresse eintragen.
-- Beides steht zentral in `_src/content.py` ganz oben (SITE = {...}). Nach einer Änderung:
+- Anrufen: `+212 668 101 328` (Marokko). WhatsApp: `+34 613 889 602` (Spanien).
+- E-Mail: `madutours@gmail.com`.
+- Alles steht zentral in `_src/content.py` ganz oben (SITE = {...}). Nach einer Änderung:
   `cd _src && python3 build.py` → neuer Inhalt liegt in `dist/`.
 - Bei Google Search Console die neue sitemap.xml einreichen: https://madutours.com/sitemap.xml
 

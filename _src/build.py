@@ -172,7 +172,7 @@ def footer(lang):
       <ul class="f-contact">
         <li>{ICON["pin"]}<span>{esc(addr)}</span></li>
         <li>{ICON["phone"]}<a href="tel:{S["phone_e164"]}">{esc(S["phone_display"])}</a></li>
-        <li>{ICON["wa"]}<a href="{wa_link(lang)}" rel="noopener" target="_blank">WhatsApp</a></li>
+        <li>{ICON["wa"]}<a href="{wa_link(lang)}" rel="noopener" target="_blank">WhatsApp {esc(S["whatsapp_display"])}</a></li>
         <li>{ICON["mail"]}<a href="mailto:{S["email"]}">{S["email"]}</a></li>
       </ul>
     </div>
@@ -368,7 +368,7 @@ def form_html(lang, page_key):
 def contact_cards(lang):
     ui = t(lang); addr = S["address"] if lang == "es" else S["address_en"]
     return f'''<div class="contact-cards">
-  <a class="ccard" href="{wa_link(lang)}" target="_blank" rel="noopener">{ICON["wa"]}<strong>WhatsApp</strong><span>{esc(S["phone_display"])}</span></a>
+  <a class="ccard" href="{wa_link(lang)}" target="_blank" rel="noopener">{ICON["wa"]}<strong>WhatsApp</strong><span>{esc(S["whatsapp_display"])}</span></a>
   <a class="ccard" href="tel:{S["phone_e164"]}">{ICON["phone"]}<strong>{"Teléfono" if lang=="es" else "Phone"}</strong><span>{esc(S["phone_display"])}</span></a>
   <a class="ccard" href="mailto:{S["email"]}">{ICON["mail"]}<strong>E-mail</strong><span>{S["email"]}</span></a>
   <div class="ccard">{ICON["pin"]}<strong>{esc(ui["where"])}</strong><span>{esc(addr)}</span></div>
